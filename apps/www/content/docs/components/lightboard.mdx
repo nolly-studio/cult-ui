@@ -69,21 +69,12 @@ npx shadcn@latest add @cult-ui/lightboard
 
 ## Usage
 
+Set the `font` prop to `"7segment"` to display digits 0–9. Letters and spaces keep their default shapes.
+
 ```tsx
-// Example usage of the Dock component with animated cards and dividers
+import { LightBoard } from "@/components/ui/lightboard"
 
-const LightBoardDemo = () => {
-  return (
-    <LightBoard
-      size={LightBoardSize.Large}
-      lightSize={4}
-      gap={1}
-      text="Hello World"
-      font="default"
-      updateInterval={100}
-    />
-  );
-};
-
-export default LightBoardDemo;
+export default function LightBoardDemo() {
+  return <LightBoard text="0123456789" font="7segment" />
+}
 ```
