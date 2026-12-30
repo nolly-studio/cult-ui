@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Get Help
-    url: https://github.com/cult-ui/ui/discussions/new?category=general
-    about: If you can't get something to work the way you expect, open a question in our discussion forums.
+    url: https://www.cult-ui.com/docs
+    about: Browse component guides, installation steps, and usage examples in the Cult UI documentation.
